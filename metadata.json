@@ -1,0 +1,5 @@
+{
+  "name": "Syrian Wallet",
+  "description": "A minimalist mobile-first money management app supporting SYP and USD currencies with exchange rate conversion, expense tracking, and AI-powered insights.",
+  "requestFramePermissions": []
+}
